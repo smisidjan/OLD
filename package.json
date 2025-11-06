@@ -1,0 +1,24 @@
+{
+  "name": "my-project",
+  "version": "1.0.0",
+  "description": "A clean and modern HTML, CSS, and JavaScript starter template",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=8080 --open=index.html",
+    "dev": "live-server --port=8080 --open=index.html",
+    "serve": "live-server --port=8080",
+    "watch": "live-server --port=8080 --watch=."
+  },
+  "keywords": [
+    "html",
+    "css",
+    "javascript",
+    "starter",
+    "template"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
